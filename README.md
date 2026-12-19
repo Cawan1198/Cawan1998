@@ -4,7 +4,7 @@ Futuro estudante de Análise e Desenvolvimento de Sistemas (ADS) no Senac São P
 
 🚀 O que estou estudando atualmente
 
-• Python 3 (Módulos 1 e 2 concluídos/em andamento — Curso em Vídeo)
+• Python 3 (Módulos 1 e 2 concluídos — Curso em Vídeo)
 • Lógica de Programação e Bases Numéricas
 • Desenvolvimento Web (HTML5 e CSS3)
 • Versionamento de código (Git e GitHub)
